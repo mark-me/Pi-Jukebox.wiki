@@ -1,4 +1,6 @@
 For my raspberry pi jukebox I used the following hardware:
-* Capacative touchscreen from adafruit
+* Raspberry Pi, I used a 
+* Capacitive Touchscreen from Adafruit: [http://www.adafruit.com/products/1983](http://www.adafruit.com/products/1983)
 * USB audiocard (since the jack output on the Raspberry Pi gave me too much of a headache)
 
+I also built my own case with speakers and in-built amp, but I'll spare you these ;-).
