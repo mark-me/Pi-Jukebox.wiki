@@ -9,7 +9,10 @@ Here you can easily do some configurations. Some that I preferred to do:
 * Internationalization options (4) - Configure your timezone and locale settings
 * Advanced options (8) - Host name (A2) - Of course you want your Pi-Jukebox recognizable in the network as such, so change it to 'pi-jukebox'. This step is not a necessity for following steps.
 
-# Setting up the NAS drive connection
+# Installing mpd and mpc
+    sudo apt-get install mpd mpc
 
+# Setting up the NAS drive connection
+For mpd 
 # Setting up USB stick configuration
 Because I wanted to make sure I was able to access the USB stick, whatever name it might have, I 
