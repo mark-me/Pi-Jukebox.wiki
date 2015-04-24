@@ -1,5 +1,5 @@
 # Installing the operating system
-I installed a raspbian pre-configured for the Capacitive touchscreen with an image downloaded from this page: [https://learn.adafruit.com/adafruit-2-8-pitft-capacitive-touch/easy-install](https://learn.adafruit.com/adafruit-2-8-pitft-capacitive-touch/easy-install). Since the installation instructions differ per operating system and  provided on [this page](http://elinux.org/RPi_Easy_SD_Card_Setup) are quite good, you can follow these.
+I installed a raspbian pre-configured for the Capacitive touchscreen with an image downloaded from this page: <https://learn.adafruit.com/adafruit-2-8-pitft-capacitive-touch/easy-install>. Since the installation instructions differ per operating system and  provided on [this page](http://elinux.org/RPi_Easy_SD_Card_Setup) are quite good, you can follow these.
 
 # Configuring the Raspberry Pi
 You can configure some settings on your Raspberry Pi using the command
