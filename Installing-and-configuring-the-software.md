@@ -32,7 +32,7 @@ Configure it:
 
     sudo nano /etc/default/mpdscribble
 
-Here we change **MPD_SYSTEMWIDE=0** to **MPD_SYSTEMWIDE=1**and add the lines:
+Here we change "MPD_SYSTEMWIDE=0" to "MPD_SYSTEMWIDE=1" and add the lines:
 
     [last.fm]
     url=http://post.audioscrobbler.com/
@@ -41,6 +41,15 @@ Here we change **MPD_SYSTEMWIDE=0** to **MPD_SYSTEMWIDE=1**and add the lines:
     journal=/var/cache/mpdscribble/lastfm.journal 	# The file where mpdscribble should store its Last.fm journal in case you do not have a connection to the Last.fm server.
 
 ## last.fm suggestions
+Wouldn't it be neat if your playlist would be supplemented with music similar to the last track in your playlist? A tool called _mpd-sima_ does just that. We install and start it with:
+
+    sudo apt-get install mpd-sima
+    sudo service mpd-sima start
+
+This automatically adds 1 track whenever your player reaches the last track in your current playlist. You can change some of it's behaviour by editing the, self explanatory, configuration file and restarting the service after that:
+
+    sudo nano /etc/mpd-sima.cfg 
+    sudo service mpd-sima restart
 
 # Music library
 ## Setting up the NAS drive
