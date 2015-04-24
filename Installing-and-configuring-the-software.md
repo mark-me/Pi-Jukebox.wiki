@@ -13,8 +13,9 @@ Here you can easily do some configurations. Some that I preferred to do:
 At first we'll just install mpd. In a later section I'll cover the configuration of mpd. To install mpd and the command line client mpc execute:
     sudo apt-get install mpd mpc
 
-# Setting up the NAS drive connection
+# Setting up the NAS drive
 My NAS drive contains a publicly (LAN public) available directory called Public, which in turn contains my music folder surprisingly called 'Music'. 
+## Mounting the NAS
 For mpd to be able to make use of your NAS drive you need to mount it at boot time. First create a directory where the NAS drive will be mounted:
 
     sudo mkdir /mnt/nas_drive
@@ -37,7 +38,10 @@ Hopefully you didn't get an error message. See if the NAS content is available o
 
 Does the output look familiar? Then everything should be fine
 
+##Making the NAS available for mpd
+In order for mpd to be able to scan the music on the NAS we must make a link to the NAS drive in the directory where mpd scans it's music. Keep in mind that I stored my music in a subdirectory called 'Music' of the just mounted directory 'Public'. Make the link like so:
 
+    sudo ln -s /mnt/nas_drive/Music/  /var/lib/mpd/music/
 
 # Setting up USB stick configuration
 Because I wanted to make sure I was able to access the USB stick, whatever name it might have, I 
