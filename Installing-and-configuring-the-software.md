@@ -10,9 +10,34 @@ Here you can easily do some configurations. Some that I preferred to do:
 * Advanced options (8) - Host name (A2) - Of course you want your Pi-Jukebox recognizable in the network as such, so change it to 'pi-jukebox'. This step is not a necessity for following steps.
 
 # Installing mpd and mpc
+At first we'll just install mpd. In a later section I'll cover the configuration of mpd. To install mpd and the command line client mpc execute:
     sudo apt-get install mpd mpc
 
 # Setting up the NAS drive connection
-For mpd 
+My NAS drive contains a publicly (LAN public) available directory called Public, which in turn contains my music folder surprisingly called 'Music'. 
+For mpd to be able to make use of your NAS drive you need to mount it at boot time. First create a directory where the NAS drive will be mounted:
+
+    sudo mkdir /mnt/nas_drive
+
+Then, to make sure the drive mounts on boot, edit fstab:
+
+    sudo nano /etc/fstab
+
+and add something along the following line
+
+    //_your.nas.drive.ip_/Public /mnt/nas_drive cifs guest,uid=1000,gid=1000,iocharset=utf8 0 0
+
+Now everything should be ready to mount the NAS at boot. To mount without rebooting now (and test whether it works), do:
+
+   sudo mount -a
+
+Hopefully you didn't get an error message. See if the NAS content is available on your Pi-Jukebox, do:
+
+    ls -l /mnt/nas_drive
+
+Does the output look familiar? Then everything should be fine
+
+
+
 # Setting up USB stick configuration
 Because I wanted to make sure I was able to access the USB stick, whatever name it might have, I 
